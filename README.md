@@ -4,11 +4,13 @@ A pure-frontend social media app where you can post, like, comment, and build a 
 
 ## Live Demo
 
-> ⚠️ Not yet deployed. Deploy the `dist/` folder (after `npm run build`) to [Vercel](https://vercel.com) or [Netlify](https://netlify.com), then paste your live link here.
+
+
+> https://www.loom.com/share/606313fe31cf4a63b46a230d7326b100
+> https://social-app-tau-inky.vercel.app/
 
 ## Screenshots
 
-> Add at least 4 screenshots here after running the app: Feed page, Create Post, Profile page, Dashboard.
 
 ## Tech Stack
 
@@ -35,23 +37,6 @@ A pure-frontend social media app where you can post, like, comment, and build a 
 - Dark mode toggle, saved to `localStorage` and restored on reload
 - Fully responsive, keyboard-focus-visible, built from reusable components (`Button`, `Input`, `Avatar`, `Modal`, `Badge`, `PostCard`, `CommentSection`)
 
-## How to Run Locally
-
-```bash
-git clone <your-repo-url>
-cd social-app
-npm install
-npm run dev
-```
-
-The app opens at `http://localhost:5173`.
-
-To build for production:
-
-```bash
-npm run build
-npm run preview
-```
 
 ## Folder Structure
 
@@ -104,22 +89,6 @@ src/
 └── index.css
 ```
 
-## localStorage Data Structure
-
-**`users`**
-```js
-{
-  id: 'usr_1703001234_abc',
-  name: 'Asad Khan',
-  email: 'asad@test.com',
-  password: 'Password123',
-  bio: 'React developer from Lahore',
-  location: 'Lahore, Pakistan',
-  avatar: 'data:image/jpeg;base64,...',
-  coverImage: null,
-  joinedAt: '2025-01-15T10:00:00Z',
-}
-```
 
 **`posts`**
 ```js
