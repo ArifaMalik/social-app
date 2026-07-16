@@ -4,6 +4,8 @@ A pure-frontend social media app where you can post, like, comment, and build a 
 
 ## Live Demo:
 
+<video controls src="WhatsApp Video 2026-07-16 at 4.52.30 PM.mp4" title="Title"></video>
+
 
 
 
