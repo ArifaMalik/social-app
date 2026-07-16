@@ -2,14 +2,25 @@
 
 A pure-frontend social media app where you can post, like, comment, and build a profile — no backend, no database, everything lives in `localStorage`.
 
-## Live Demo
+## Live Demo:
+
 
 
 
 > https://www.loom.com/share/606313fe31cf4a63b46a230d7326b100
 > https://social-app-tau-inky.vercel.app/
 
-## Screenshots
+## Screenshots:
+<img width="1366" height="768" alt="2026-07-16 (5)" src="https://github.com/user-attachments/assets/7bc04bc1-1e7f-49ac-b328-6b3dd31c519e" />
+
+<img width="1366" height="768" alt="2026-07-16" src="https://github.com/user-attachments/assets/a7b7dd77-96f8-4598-83dd-3e87f0fc1eef" />
+
+<img width="1366" height="768" alt="2026-07-16 (3)" src="https://github.com/user-attachments/assets/b7ab2acf-0827-4435-9ba2-014f5c865b4b" />
+
+<img width="1366" height="768" alt="2026-07-15 (1)" src="https://github.com/user-attachments/assets/52ab27e6-ed12-4308-b018-d44bb6e3a2a5" />
+
+
+
 
 
 ## Tech Stack
