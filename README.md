@@ -6,6 +6,8 @@ A pure-frontend social media app where you can post, like, comment, and build a 
 
 <video controls src="WhatsApp Video 2026-07-16 at 4.52.30 PM.mp4" title="Title"></video>
 
+https://www.loom.com/share/47a25a9e623c4f12877178a4383025e2
+
 
 
 
