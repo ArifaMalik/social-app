@@ -17,6 +17,9 @@ https://www.loom.com/share/47a25a9e623c4f12877178a4383025e2
 ## Screenshots:
 <img width="1366" height="768" alt="2026-07-16 (5)" src="https://github.com/user-attachments/assets/7bc04bc1-1e7f-49ac-b328-6b3dd31c519e" />
 
+<img width="1366" height="768" alt="2026-07-28 (1)" src="https://github.com/user-attachments/assets/69875e45-02fc-4b8a-bf36-3279fb47952e" />
+
+
 <img width="1366" height="768" alt="2026-07-16" src="https://github.com/user-attachments/assets/a7b7dd77-96f8-4598-83dd-3e87f0fc1eef" />
 
 <img width="1366" height="768" alt="2026-07-16 (3)" src="https://github.com/user-attachments/assets/b7ab2acf-0827-4435-9ba2-014f5c865b4b" />
